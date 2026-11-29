@@ -1,0 +1,25 @@
+selector {
+    property: value;
+}
+
+.project-card{
+    background-color: white;
+    color: darkgray;
+    font-family: Arial;
+    padding: 20px;
+    margin: 15px;
+    border: 1px, solid grey;
+}
+
+.projects-container {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+@media (max-width: 600px) {
+    .projects-container {
+        flex-direction: column;
+    }
+}
