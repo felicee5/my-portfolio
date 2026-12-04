@@ -271,8 +271,6 @@ detailButtons.forEach(function(button) {
 
 });
 
-
-
 // ==========================================
 // 6. CLOSE BUTTON EVENT LISTENER
 // ==========================================
@@ -285,8 +283,6 @@ if (closeDetailsButton) {
     );
 
 }
-
-
 
 // ==========================================
 // 7. HORIZONTAL GALLERY NAVIGATION
@@ -321,8 +317,6 @@ galleryButtons.forEach(function(button) {
 
 });
 
-
-
 // ==========================================
 // 8. HOME BUTTON NAVIGATION
 // ==========================================
@@ -352,8 +346,6 @@ if (projectButton) {
 
 }
 
-
-
 // ==========================================
 // 9. KEYBOARD INTERACTION
 // ==========================================
@@ -372,8 +364,6 @@ document.addEventListener("keydown", function(event) {
     }
 
 });
-
-
 
 // ==========================================
 // END OF SCRIPT
