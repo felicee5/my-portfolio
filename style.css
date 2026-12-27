@@ -463,3 +463,7 @@ button:focus-visible, a:focus-visible, .project-gallery:focus-visible {
     }
     
 }
+.hero {
+    background: #d2dbeb !important;
+    min-height: 680px !important;
+}
